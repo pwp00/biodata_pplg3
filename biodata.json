@@ -1,0 +1,23 @@
+[
+    {
+        "nama": "Panca Walendra Putra",
+        "tempat_lahir": "Bandung",
+        "tanggal_lahir": "2008-05-28",
+        "alamat": {
+            "jalan": "Kp Sindangsari Lio RT 03 RW 07",
+            "desa": "Mekarmaju",
+            "kecamatan": "Pasirjambu"
+        },
+        "hobi": [
+            "Gaming",
+            "Musik",
+            "Membaca"
+        ],
+        "kontak": {
+            "email": "pancawalendraputramarhas@gmail.com",
+            "whatsapp": "085215327903",
+            "github": "pwp00",
+            "instagram": "walendrathegreat"
+        }
+    }
+]
