@@ -1,0 +1,11 @@
+git init
+ git config user.email "emailkamu"
+git add .
+git remote add origin [paste linknya]
+git commit -m "kasih catatan commit"
+git push -u origin master
+
+untuk update
+git add .
+git commit -m "kasih catatan commit"
+git push
